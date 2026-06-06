@@ -1,0 +1,5 @@
+[voice_settings]
+speaker_id = 8
+
+[weather_settings]
+city_id = "280010"
