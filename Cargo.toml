@@ -9,6 +9,6 @@ serenity = "0.12"
 dotenvy = "0.15"
 ollama-rs = "0.2"
 toml = "0.8"
-serde = "1.0.228"
+serde = { version = "1.0.228", features = ["derive"] }
 eframe = "0.27"
 poise = "0.6.2"
